@@ -1,5 +1,7 @@
-# 💫 Hi 👋, I'm Rajdeep Ganguly
-**A passionate Software Developer ||  Automate and reduce Human Labor**
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Rajdeep%20Ganguly&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Software%20Engineer&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
+
+
+
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/raj.ganguly) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rajdeep-ganguly-12790a249) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bijoyaganguly7749@gmail.com) 
 
@@ -17,8 +19,23 @@
 ![](https://streak-stats.demolab.com/?user=RajXcoder-web&theme=gotham&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=RajXcoder-web&theme=gotham&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=RajXcoder-web&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://github.com/RajXcoder-web">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=RajXcoder-web&cache_seconds=7200&layout=compact&theme=tokyonight&border_radius=10" alt="RajXcoder-web's GitHub Stats" />
+  </a>
+  <img src="https://streak-stats.demolab.com/?user=RajXcoder-web&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="RajXcoder-web's GitHub Streak" width="49%" />
+</p>
+<p align="center">
+  <img src="https://trophy.ryglcloud.net/?username=RajXcoder-web&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="'s GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=RajXcoder-web&theme=tokyonight&radius=10" alt="RajXcoder-web's Activity Graph" />
+</p>
+
+
+
+
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
