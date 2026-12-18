@@ -29,9 +29,7 @@
 <p align="center">
   <img src="https://trophy.ryglcloud.net/?username=RajXcoder-web&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="'s GitHub Trophies" />
 </p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=RajXcoder-web&theme=tokyonight&radius=10" alt="RajXcoder-web's Activity Graph" />
-</p>
+
 
 
 
